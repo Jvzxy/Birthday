@@ -269,7 +269,7 @@ class Flame:
 # ---------------------------------------------------------------- renderer
 class BirthdayRenderer(Canvas):
     def __init__(self, width, height, font_size=None, font_path=None, seed=7,
-                 caption="@yourname.ascii", loop=24.0, shift=0.0, hud=True, tilt=0.10, **_):
+                 caption="@jvzxy.ascii", loop=24.0, shift=0.0, hud=True, tilt=0.10, **_):
         self._setup_canvas(width, height, font_size, font_path, loop, caption, hud, tilt)
         self.cam = 26.0
         self.Mt = self._matrix(0.0)
